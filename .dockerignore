@@ -1,0 +1,17 @@
+node_modules
+.next
+dist
+out
+.git
+.gitignore
+.env
+.env.local
+.env.*.local
+*.log
+npm-debug.log*
+coverage
+backups
+*.sql
+*.sql.gz
+*.dump
+README.md
